@@ -1,0 +1,139 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!244 &-1772903963810161491
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: 87bd369bf020a3d75be627dc597c015b
+  m_EffectName: Attenuation
+  m_MixLevel: 4527f021060288fb2a0f7d1e2efa8c2d
+  m_Parameters: []
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
+--- !u!241 &24100000
+AudioMixerController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: GeneralMixer
+  m_OutputGroup: {fileID: 0}
+  m_MasterGroup: {fileID: 24300002}
+  m_Snapshots:
+  - {fileID: 24500006}
+  m_StartSnapshot: {fileID: 24500006}
+  m_SuspendThreshold: -80
+  m_EnableSuspend: 1
+  m_UpdateMode: 0
+  m_ExposedParameters: []
+  m_AudioMixerGroupViews:
+  - guids:
+    - 4367d5eedb0d4124da3f28f063d7da05
+    - 6e1879da7143138fa9f0c967da36dec2
+    - 2f913846a9881e9048b83285d35c28f7
+    name: View
+  m_CurrentViewIndex: 0
+  m_TargetSnapshot: {fileID: 24500006}
+--- !u!243 &24300002
+AudioMixerGroupController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Master
+  m_AudioMixer: {fileID: 24100000}
+  m_GroupID: 4367d5eedb0d4124da3f28f063d7da05
+  m_Children:
+  - {fileID: 6804611957541505400}
+  - {fileID: 3598218134844458073}
+  m_Volume: 1cd44455ceee131bcbc7639a120e9429
+  m_Pitch: ced9415ec294c6bd1af17a1ccd7a23c1
+  m_Send: 00000000000000000000000000000000
+  m_Effects:
+  - {fileID: 24400004}
+  m_UserColorIndex: 0
+  m_Mute: 0
+  m_Solo: 0
+  m_BypassEffects: 0
+--- !u!244 &24400004
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: b42a88d5ff5a414eb80f3bd1668b6349
+  m_EffectName: Attenuation
+  m_MixLevel: 15ac4bc856dbecdcfbd3d7f4e3949ae6
+  m_Parameters: []
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
+--- !u!245 &24500006
+AudioMixerSnapshotController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Snapshot
+  m_AudioMixer: {fileID: 24100000}
+  m_SnapshotID: 8f0e564448858fcf1a61aca5f344e0e7
+  m_FloatValues:
+    6bf02b30202f2160fa42b224afaa9eb2: -14.369635
+  m_TransitionOverrides: {}
+--- !u!243 &3598218134844458073
+AudioMixerGroupController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: SFX
+  m_AudioMixer: {fileID: 24100000}
+  m_GroupID: 6e1879da7143138fa9f0c967da36dec2
+  m_Children: []
+  m_Volume: 76f446d3055548c458362fadd73854d9
+  m_Pitch: 5c8f5428803150ce68ba2a5a4ea8d441
+  m_Send: 00000000000000000000000000000000
+  m_Effects:
+  - {fileID: -1772903963810161491}
+  m_UserColorIndex: 0
+  m_Mute: 0
+  m_Solo: 0
+  m_BypassEffects: 0
+--- !u!244 &6626372271017503020
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: 5c1d43243945dce52b61e23fb8df3aef
+  m_EffectName: Attenuation
+  m_MixLevel: 361adfa136700ae238d1abdaa52e41c4
+  m_Parameters: []
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
+--- !u!243 &6804611957541505400
+AudioMixerGroupController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Music
+  m_AudioMixer: {fileID: 24100000}
+  m_GroupID: 2f913846a9881e9048b83285d35c28f7
+  m_Children: []
+  m_Volume: 6bf02b30202f2160fa42b224afaa9eb2
+  m_Pitch: e8fd5b8b878a6a92fbff3b2396d3b645
+  m_Send: 00000000000000000000000000000000
+  m_Effects:
+  - {fileID: 6626372271017503020}
+  m_UserColorIndex: 0
+  m_Mute: 0
+  m_Solo: 0
+  m_BypassEffects: 0

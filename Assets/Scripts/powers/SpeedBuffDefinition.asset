@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7010b49449e3e47ef8c4149c03f42004, type: 3}
+  m_Name: SpeedBuffDefinition
+  m_EditorClassIdentifier: Assembly-CSharp::SpeedBuffDefinition
+  icon: {fileID: 521381901183072127, guid: 8f5a69d92e885fc3fb15c42fd81558b3, type: 3}
+  timeToLiveSec: 5
+  isPassive: 1
+  speedMultiplier: 2

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 391bfa54d5bee7d5588f4b0776528f0e, type: 3}
+  m_Name: ExplosionDefinition
+  m_EditorClassIdentifier: Assembly-CSharp::ExplosionDefinition
+  icon: {fileID: 2184518147471867008, guid: 03c6b8af74d39a793a27659115d43166, type: 3}
+  timeToLiveSec: 5
+  isPassive: 0
+  activateSound: {fileID: 8300000, guid: 6422ad41d4d897c5f9b4915cf085e9e0, type: 3}
+  force: 5
+  aoeRadius: 2.5
+  explosionParticlesPrefab: {fileID: 6663760176555787801, guid: aa7aebdc3df8f2d3cb2885730a96822f, type: 3}
